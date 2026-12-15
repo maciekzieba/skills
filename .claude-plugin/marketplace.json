@@ -1,0 +1,14 @@
+{
+  "name": "maciekzieba-skills",
+  "description": "Prywatne pluginy Claude Code: prognoza warunków na freeride.",
+  "owner": {
+    "name": "Maciek Zieba"
+  },
+  "plugins": [
+    {
+      "name": "freeride-powder-forecast",
+      "source": "./freeride-powder-forecast",
+      "description": "Prognoza puchu na jutrzejszy freeride: Tatry (PL, SK), całe Alpy, Szwecja, Norwegia."
+    }
+  ]
+}

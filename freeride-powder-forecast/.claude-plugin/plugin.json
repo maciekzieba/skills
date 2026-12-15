@@ -1,0 +1,9 @@
+{
+  "name": "freeride-powder-forecast",
+  "description": "Znajduje do 10 miejsc na jutrzejszy poranny freeride (mocny nocny opad, prawie bez wiatru, słońce) w Tatrach (PL, SK), całych Alpach, Szwecji i Norwegii.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Maciek Zieba"
+  },
+  "keywords": ["freeride", "powder", "snow", "forecast", "ski"]
+}
